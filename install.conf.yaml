@@ -28,6 +28,7 @@
     ~/.config/jj/config.toml: jj.toml
     ~/.config/mimeapps.list:
     ~/.config/opencode/opencode.jsonc:
+    ~/.local/share/applications/firefox.desktop:
     ~/.pi/agent/AGENTS.md: pi/AGENTS.md
     ~/.pi/agent/settings.json: pi/settings.json
     ~/.pi/agent/models.json: pi/models.json

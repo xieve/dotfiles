@@ -85,6 +85,19 @@
     kernelModules = [ "ddcci" ];
   };
 
+  # Give programs slightly more time to exit before killing them on shutdown
+  systemd.user.services."org.gnome.Shell@" = {
+    serviceConfig.TimeoutStopSec = 10;
+    enableDefaultPath = false;
+  };
+  systemd.user.units."app-gnome-.scope" = {
+    text = ''
+      [Scope]
+      KillMode = mixed
+    '';
+    overrideStrategy = "asDropin";
+  };
+
   services = {
     desktopManager.gnome.enable = true;
     displayManager.gdm.enable = true;
