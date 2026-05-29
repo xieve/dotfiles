@@ -10,6 +10,7 @@ in
 {
   imports = [
     ./hardware.nix
+    ../cachix.nix
     ../common.nix
   ];
 
