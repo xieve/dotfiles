@@ -56,7 +56,7 @@
     device = "/dev/disk/by-uuid/0c9f6801-a049-4e37-bda3-fb6bf5b15025";
     fsType = "btrfs";
     options = [
-      "subvol=nix"
+      "subvol=swap"
       "noatime"
     ];
   };
