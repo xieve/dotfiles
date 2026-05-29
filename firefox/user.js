@@ -11,7 +11,6 @@ user_pref("browser.tabs.inTitlebar", 1);
 user_pref("browser.toolbarbuttons.introduced.sidebar-button", true);
 user_pref("browser.topsites.blockedSponsors", "[\"amazon\",\"temuaffiliateprogram.pxf\",\"partnerprogramm.otto\"]");
 user_pref("browser.urlbar.maxRichResults", 20);
-user_pref("browser.urlbar.openintab", true);
 user_pref("devtools.chrome.enabled", true);
 user_pref("extensions.activeThemeID", "firefox-compact-dark@mozilla.org");
 user_pref("font.name.monospace.x-western", "FiraCode Nerd Font");
