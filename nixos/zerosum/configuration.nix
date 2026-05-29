@@ -78,6 +78,10 @@ in
     # be renamed to "Touchscreen"
     Touchscreen.DisableOnPalm = true;
     Touchscreen.DisableOnStylus = true;
+    DFT = {
+      # Fix random button presses
+      ButtonMinMag = 3000;
+    };
   };
 
   services = {
