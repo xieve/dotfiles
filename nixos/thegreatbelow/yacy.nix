@@ -1,6 +1,12 @@
-{ config, lib, ... }:
+{
+  config,
+  lib,
+  pkgs,
+  ...
+}:
 let
   inherit (config.virtualisation.oci-containers.containers.yacy) serviceName;
+  blacklistPath = "/run/search-blacklist/auto.black";
 in
 {
   virtualisation.oci-containers.containers.yacy = {
@@ -10,6 +16,7 @@ in
     ];
     volumes = [
       "yacy_search_server_data:/opt/yacy_search_server/DATA"
+      "${blacklistPath}:/opt/yacy_search_server/DATA/LISTS/auto.black"
       "/var/lib/trawl/ca.crt:/etc/ssl/cert.pem"
     ];
     extraOptions = [

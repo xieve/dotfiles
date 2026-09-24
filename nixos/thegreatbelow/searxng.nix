@@ -28,6 +28,8 @@ let
 in
 {
   systemd.services.searx-init = {
+    after = [ "search-blacklist-update.service" ];
+    wants = [ "search-blacklist-update.service" ];
     script = lib.mkForce ''
       cd /run/searx
 
@@ -93,6 +95,7 @@ in
         static_use_hash = true;
         query_in_title = true;
       };
+      # hostnames.remove = "/run/search-blacklist/blacklist.json";
       outgoing = {
         max_redirects = 30;
         enable_http2 = true;
