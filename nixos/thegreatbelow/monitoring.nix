@@ -25,6 +25,7 @@ in
             enable = true;
             port = 9001;
             inherit listenAddress;
+            enableReload = true;
           }
         ]
         ++
