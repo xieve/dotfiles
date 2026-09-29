@@ -53,6 +53,7 @@ in
               ];
               nginx = { };
               zfs = { };
+              systemd = { };
             }
       );
   };
