@@ -49,6 +49,7 @@ in
           ${concatMapAttrsStringSep "\n" (path: acl: ''
             (
               if [ ! -e '${path}' ]; then
+                mkdir --parents ${escapeShellArg (dirOf path)}
                 ${getExe' pkgs.inotify-tools "inotifywait"} \
                   -e create \
                   --include '/${escapeRegex (baseNameOf path)}$' \
