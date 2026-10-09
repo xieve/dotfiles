@@ -107,7 +107,8 @@ in
         MITM_PORT = "8192";
         MITM_CA_DIR = "/data/proxy-ca";
         MITM_MAX_TIER = "4";
-        MITM_ALWAYS_SCRAPE = "true";
+        MITM_ALWAYS_SCRAPE = "false";
+        MITM_ESCALATE_429 = "true";
         MITM_DEBUG = "false";
       };
     };
