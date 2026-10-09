@@ -78,6 +78,9 @@ in
     boot.supportedFilesystems = [ "zfs" ];
     networking.hostId = "df6e6c66"; # head -c 8 /etc/machine-id
     services.zfs.autoScrub.enable = true;
+    boot.extraModprobeConfig = ''
+      options zfs zfs_arc_min=3221225472
+    '';
 
     # Directory setup
     systemd.tmpfiles.settings."10-srv" = {
