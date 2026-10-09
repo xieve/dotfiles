@@ -40,6 +40,8 @@ in
         serviceConfig = {
           User = "ghb";
           Restart = "always";
+          CPUWeight = 10;
+          IOWeight = 10;
         };
       };
   };
