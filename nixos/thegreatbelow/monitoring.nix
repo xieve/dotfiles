@@ -66,6 +66,10 @@ in
       proxyPass = "http://${grafana.http_addr}:${toString grafana.http_port}";
       auth = true;
       proxyWebsockets = true;
+      headers = {
+        X-Frame-Options = "";
+        Content-Security-Policy = "default-src https: data: blob: 'unsafe-eval' 'unsafe-inline'; object-src 'none'; frame-ancestors https://home.xieve.net";
+      };
     };
   };
 

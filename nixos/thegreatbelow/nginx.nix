@@ -134,6 +134,10 @@ in
           proxyPass = "http://[::1]:${toString cfg.server_port}";
           localOnly = true;
           proxyWebsockets = true;
+          headers = {
+            X-Frame-Options = "";
+            Content-Security-Policy = "default-src https: data: blob: 'unsafe-eval' 'unsafe-inline'; object-src 'none'; frame-ancestors https://home.xieve.net";
+          };
         };
       "nodered.xieve.net" = {
         localOnly = true;
