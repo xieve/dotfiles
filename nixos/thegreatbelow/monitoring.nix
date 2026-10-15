@@ -53,8 +53,8 @@ in
                 "processes"
               ];
               nginx = { };
-              zfs = { };
               systemd = { };
+              smartctl = { };
             }
       );
   };
