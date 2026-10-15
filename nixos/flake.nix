@@ -40,6 +40,10 @@
       url = "github:nielsfaber/scheduler-component";
       flake = false;
     };
+    home-assistant-component-circadian-lighting = {
+      url = "github:claytonjn/hass-circadian_lighting";
+      flake = false;
+    };
     home-assistant-card-scheduler = {
       url = "github:nielsfaber/scheduler-card";
       flake = false;

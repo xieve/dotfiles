@@ -30,6 +30,7 @@ in
       homeassistant-material-symbols
       homeassistant-node-red
       homeassistant-scheduler-component
+      homeassistant-circadian-lighting
     ];
     customLovelaceModules =
       with pkgs.home-assistant-custom-lovelace-modules;
@@ -61,6 +62,18 @@ in
         }
       ];
       # frontend.themes = "!include themes/bubble.yaml";
+      circadian_lighting = {
+        sunrise_time = "7:00";
+        sunset_time = "19:00";
+        interval = 300;
+        transition = 295;
+      };
+      switch = [ {
+        platform = "circadian_lighting";
+        lights_ct = [ "light.zimmer" ];
+        sleep_colortemp = 4100;
+        initial_transition = 60;
+      } ];
     };
   };
 

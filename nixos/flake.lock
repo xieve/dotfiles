@@ -115,6 +115,22 @@
         "type": "github"
       }
     },
+    "home-assistant-component-circadian-lighting": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1758322380,
+        "narHash": "sha256-6S1wIO6UgPdUPt9oDCzIb4duUOql4KgnTd6MjRhrSb0=",
+        "owner": "claytonjn",
+        "repo": "hass-circadian_lighting",
+        "rev": "ed03e159b9a1db8f08a94b7de8c3b6b73fa0eb92",
+        "type": "github"
+      },
+      "original": {
+        "owner": "claytonjn",
+        "repo": "hass-circadian_lighting",
+        "type": "github"
+      }
+    },
     "home-assistant-component-scheduler": {
       "flake": false,
       "locked": {
@@ -445,6 +461,7 @@
         "fasttext-lid": "fasttext-lid",
         "forge-src": "forge-src",
         "home-assistant-card-scheduler": "home-assistant-card-scheduler",
+        "home-assistant-component-circadian-lighting": "home-assistant-component-circadian-lighting",
         "home-assistant-component-scheduler": "home-assistant-component-scheduler",
         "home-assistant-lovelace-module-material-you": "home-assistant-lovelace-module-material-you",
         "home-assistant-material-symbols": "home-assistant-material-symbols",
