@@ -15,6 +15,9 @@ in
     broadwayd-ghb = {
       enable = true;
       script = with pkgs; "${getExe' gtk4 "gtk4-broadwayd"} --unixsocket=${socket} :0";
+      postStop = ''
+        rm -f ${socket}
+      '';
       serviceConfig = {
         User = "ghb";
         RuntimeDirectory = "broadwayd-ghb";
