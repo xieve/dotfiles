@@ -69,33 +69,16 @@
         "systems": "systems"
       },
       "locked": {
-        "lastModified": 1731533236,
-        "narHash": "sha256-l0KFg5HjrsfsO/JpG+r7fRrqm12kzFHyUHqHCVpMMbI=",
+        "lastModified": 1791914995,
+        "narHash": "sha256-Zf/xfQEAasnwnmEfHqW/4hjDE/s44yn2hD4RuVIZRjA=",
         "owner": "numtide",
         "repo": "flake-utils",
-        "rev": "11707dc2f618dd54ca8739b309ec4fc024de578b",
+        "rev": "b7a79d3fea1e214f6d668d521cecec0c01e26544",
         "type": "github"
       },
       "original": {
         "owner": "numtide",
         "repo": "flake-utils",
-        "type": "github"
-      }
-    },
-    "forge-src": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1779727551,
-        "narHash": "sha256-b4rbxx1KoedgfvSlJmCblm8hqKwgAZR6rX/a+w8vZgc=",
-        "owner": "enklht",
-        "repo": "forge",
-        "rev": "2545063617f51ab15a8caaac8526039e471e996f",
-        "type": "github"
-      },
-      "original": {
-        "owner": "enklht",
-        "ref": "fix-workspace-remove",
-        "repo": "forge",
         "type": "github"
       }
     },
@@ -118,11 +101,11 @@
     "home-assistant-component-circadian-lighting": {
       "flake": false,
       "locked": {
-        "lastModified": 1758322380,
-        "narHash": "sha256-6S1wIO6UgPdUPt9oDCzIb4duUOql4KgnTd6MjRhrSb0=",
+        "lastModified": 1792456039,
+        "narHash": "sha256-tFwlnZWfsxvVcG9VJklSgwHFwDM1ZIai60AStoB+Pus=",
         "owner": "claytonjn",
         "repo": "hass-circadian_lighting",
-        "rev": "ed03e159b9a1db8f08a94b7de8c3b6b73fa0eb92",
+        "rev": "0b80e6f7aee2ddd5fe3c01682c37f252972de6fd",
         "type": "github"
       },
       "original": {
@@ -150,11 +133,11 @@
     "home-assistant-lovelace-module-material-you": {
       "flake": false,
       "locked": {
-        "lastModified": 1788402470,
-        "narHash": "sha256-na4prtQCiHYX2P+bFtF1tHlTKO3ljzrO5xXfKAnfJ/o=",
+        "lastModified": 1792107075,
+        "narHash": "sha256-7Eq0a0Fv4yK9B4D31+6+XAZ/Xb5nkC6WSlYSh/gru/g=",
         "owner": "Nerwyn",
         "repo": "material-you-utilities",
-        "rev": "24bf765cb75706ec8b81cd686a0599cfd18d9229",
+        "rev": "f801f4e930f2a97455893d6e94ee8dccbdc69cfc",
         "type": "github"
       },
       "original": {
@@ -166,11 +149,11 @@
     "home-assistant-material-symbols": {
       "flake": false,
       "locked": {
-        "lastModified": 1789092560,
-        "narHash": "sha256-Vssul0REutP49CRfR7P/rIegjYT+9MbDvUSLovjAw4Y=",
+        "lastModified": 1791533807,
+        "narHash": "sha256-Ky9p+qNyxVyutxxA5yVLxNpmisGtLaGWBe6Xh+Ki1do=",
         "owner": "beecho01",
         "repo": "material-symbols",
-        "rev": "781013571b3f44ce172f9542e9c5bd8e700cae89",
+        "rev": "08db1616bb51cedbdc3ac185bccc21d204d8cda8",
         "type": "github"
       },
       "original": {
@@ -182,11 +165,11 @@
     "home-assistant-node-red": {
       "flake": false,
       "locked": {
-        "lastModified": 1787622273,
-        "narHash": "sha256-mKjn9nYTnxURzvujGGlDAquwuO74j8tanncdH2SpmlM=",
+        "lastModified": 1791824134,
+        "narHash": "sha256-zEiz/2RKzpHIpS7n1w8RghlXNRwwBEGasquOBxvWM9I=",
         "owner": "zachowj",
         "repo": "hass-node-red",
-        "rev": "8941ff9f6e5112e3726a1314e6d3ad5e3685a3de",
+        "rev": "7e58fbf0df937ce6a9d3717d4e7aa9fa48ec30ce",
         "type": "github"
       },
       "original": {
@@ -198,11 +181,11 @@
     "home-assistant-theme-material-you": {
       "flake": false,
       "locked": {
-        "lastModified": 1787442833,
-        "narHash": "sha256-QH6g5CArk1hO5u7WVDd0JtKUAH96OpoQd44qJtO9MEQ=",
+        "lastModified": 1792109289,
+        "narHash": "sha256-qsjwPumC2O2eZz5qtmE2BkhM+e4+ctZV9lzfld3RKoI=",
         "owner": "Nerwyn",
         "repo": "material-rounded-theme",
-        "rev": "3cee02a49353583100d8cb7936a26d290f77d0b9",
+        "rev": "7b211735667bed649e16f910e5b458b94aad5c87",
         "type": "github"
       },
       "original": {
@@ -219,11 +202,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1789478010,
-        "narHash": "sha256-NwuX1zZ3dUJQquchL4MV+MEjEoBl2y4xE6Tf9bsMrwA=",
+        "lastModified": 1791957444,
+        "narHash": "sha256-XQklFBqmIRX83iRM03Bn1evdPyA7nLQSsx4WVtAOVhs=",
         "owner": "hydrui",
         "repo": "hydrui",
-        "rev": "a0b45c3c21b437bde9654f9077fb09107bd79050",
+        "rev": "1f7a372250f4cfe3323eaca4d2a7935edf7a7af5",
         "type": "github"
       },
       "original": {
@@ -240,11 +223,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1789435449,
-        "narHash": "sha256-h4se55q4yg8W3AvurRoITHiJ4NXYPQDBzrlmaqYWaPU=",
+        "lastModified": 1792623821,
+        "narHash": "sha256-byrtGqhIf82z/9k0X84ClTb2Pdy9ilUIT31azutD4bs=",
         "owner": "hydrui",
         "repo": "hydrus-nix",
-        "rev": "1f529dd2632a201a173def37d917290dbd89bde6",
+        "rev": "6f3c7947bf9e2f71b72bd76477af1c04547d26cc",
         "type": "github"
       },
       "original": {
@@ -276,11 +259,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1789892076,
-        "narHash": "sha256-Dkg4VKPmDPqTwaiw2WH5br73tXoL1qrOO0xJnR4TlcA=",
+        "lastModified": 1792309949,
+        "narHash": "sha256-2DAEMk8YkV8OF6N2uw9jQ016cYoNkcgnq50AShwWxNw=",
         "owner": "nix-community",
         "repo": "nix-index-database",
-        "rev": "9ad722673ab3b3f91f02135e53775825b240b869",
+        "rev": "1b4d1758fa6053c5d6284254a793134fa602fbff",
         "type": "github"
       },
       "original": {
@@ -294,11 +277,11 @@
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1789964597,
-        "narHash": "sha256-L+tPmy48VrsS/qVrj504pETaGEcVFMs1QpU5kKpBo0U=",
+        "lastModified": 1792728804,
+        "narHash": "sha256-9ylfkYOvq0SiMYaDJ/wVjSD1MPclnewbL2a5SVxXSg8=",
         "owner": "nix-community",
         "repo": "nix-vscode-extensions",
-        "rev": "fa4ec37adf8d8c725bfd8915c497ed41c7cb0f70",
+        "rev": "38be83a22538cc79c3d14d53e8d312d5c32eedea",
         "type": "github"
       },
       "original": {
@@ -376,11 +359,11 @@
     },
     "nixpkgs-unstable": {
       "locked": {
-        "lastModified": 1789921291,
-        "narHash": "sha256-Ft/BRnIqw1MywFoXydKobjjWmDFgDdYtSpJliE8+yUw=",
+        "lastModified": 1792502884,
+        "narHash": "sha256-IoNisKcGbUjdd45qCqywGMCYmZ5EnkxezvLII0FWwNA=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "44a91898084f46797b5fac650c7e8c9ac38c43d4",
+        "rev": "02c087f3fe673c9e317f206a627cb6b910336dbe",
         "type": "github"
       },
       "original": {
@@ -424,11 +407,11 @@
     },
     "nixpkgs_4": {
       "locked": {
-        "lastModified": 1789885152,
-        "narHash": "sha256-mDNo95riUw8k0MA2Btzj/OuiMcfLKofqIliLYsLbrSY=",
+        "lastModified": 1792615934,
+        "narHash": "sha256-MlvRfa1O5Cqc2/a+gG+l9TSuowEoCKCmrJ1d9oAVm0I=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "6d663c0533ff269008fb84e45930151e37c99db9",
+        "rev": "da6dc0e7b26060f2f71ce3ef7088fb56ee44fa36",
         "type": "github"
       },
       "original": {
@@ -459,7 +442,6 @@
       "inputs": {
         "automatic-ripping-machine": "automatic-ripping-machine",
         "fasttext-lid": "fasttext-lid",
-        "forge-src": "forge-src",
         "home-assistant-card-scheduler": "home-assistant-card-scheduler",
         "home-assistant-component-circadian-lighting": "home-assistant-component-circadian-lighting",
         "home-assistant-component-scheduler": "home-assistant-component-scheduler",
@@ -483,11 +465,11 @@
     "searxng-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1790006209,
-        "narHash": "sha256-BPWG8aoiIAGOWQpRMtDzSU9Azzkd9jBEk7czEOXjN74=",
+        "lastModified": 1792445272,
+        "narHash": "sha256-d9KztINkg47H1Shr6lzJEN6B/zhUcZT0ec66BipJnnI=",
         "owner": "searxng",
         "repo": "searxng",
-        "rev": "df67eb6c2608c5b2f909ed7c42b0a4bd3823f78f",
+        "rev": "81371861f67226091d1c4df2e3908a11d3b54eb9",
         "type": "github"
       },
       "original": {
