@@ -47,13 +47,14 @@ in
       OAUTH_WELLKNOWN_URL = "https://auth.xieve.net/.well-known/openid-configuration";
       OAUTH_PROVIDER_NAME = "Authelia";
       OAUTH_AUTO_REDIRECT = "true";
-      INFERENCE_TEXT_MODEL = "minimax-m3";
-      INFERENCE_IMAGE_MODEL = "minimax-m3";
+      INFERENCE_TEXT_MODEL = "deepseek-v4.1-flash";
+      INFERENCE_IMAGE_MODEL = "deepseek-v4.1-flash";
       INFERENCE_ENABLE_AUTO_TAGGING = "true";
       INFERENCE_LANG = "english";
       INFERENCE_CONTEXT_LENGTH = "32768";
       INFERENCE_MAX_OUTPUT_TOKENS = "16384";
       INFERENCE_USE_MAX_COMPLETION_TOKENS = "true";
+      OPENAI_REASONING_EFFORT = "none";
       EMBEDDING_TEXT_MODEL = "bge-m3";
       EMBEDDING_DIMENSIONS = "1024";
       # max context is 8192 tokens, this is the amount of chars after which content will be truncated
