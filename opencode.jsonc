@@ -5,12 +5,12 @@
       "npm": "@ai-sdk/openai-compatible",
       "name": "Uni",
       "models": {
-        "minimax-m3": {
-          "name": "Minimax M3",
+        "deepseek-v4.1-flash": {
+          "name": "DeepSeek V4.1 Flash",
           "limit": {
-            "context": 65536,
-            "input": 49152,
-            "output": 16384
+            "context": 131072,
+            "input": 98304,
+            "output": 32768
           }
         }
       }
