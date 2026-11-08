@@ -10,6 +10,7 @@ vim.cmd.packadd("nvim-ts-autotag")
 require("nvim-ts-autotag").setup {}
 vim.cmd.packadd("vim-matchup")
 vim.g.matchup_matchparen_deferred = 1
+vim.g.matchup_matchparen_offscreen = {method = "popup"}
 
 -- Automatic whitespace
 vim.cmd.packadd("sleuth")
