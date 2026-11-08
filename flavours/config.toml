@@ -3,7 +3,8 @@
 # Vim & Tmux
 [[item]]
 file = "~/.dotfiles/vim/colors/flavours.vim"
-template = "vim"
+template = "tinted-vim"
+subtemplate = "tinted-vim"
 rewrite = true
 # Replaces the dynamic theme name with "flavours"
 hook = "sed -i \"s/^let g:colors_name = \\\".*\\\"$/let g:colors_name = \\\"flavours\\\"/\" ~/.dotfiles/vim/colors/flavours.vim"
