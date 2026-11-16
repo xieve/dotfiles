@@ -85,6 +85,9 @@
     kernelModules = [ "ddcci" ];
   };
 
+  # Subpixel layout
+  fonts.fontconfig.subpixel.rgba = "rgb";
+
   # Give programs slightly more time to exit before killing them on shutdown
   systemd.user.services."org.gnome.Shell@" = {
     serviceConfig.TimeoutStopSec = 10;
