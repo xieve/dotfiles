@@ -13,6 +13,9 @@
             "output": 32768
           }
         }
+      },
+      "options": {
+        "baseURL": "{file:~/.config/opencode/UNI_URL}"
       }
     }
   },
