@@ -7,7 +7,7 @@
     nixos-hardware-zerosum.url = "github:nixos/nixos-hardware/7dd4ad06e9b42c2de422a082f0b7d1dbe8aff1d3";
     nixos-wsl.url = "github:nix-community/NixOS-WSL";
     nixpkgs-unstable.url = "github:nixos/nixpkgs/nixos-unstable";
-    nixpkgs.url = "github:nixos/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:nixos/nixpkgs/nixos-26.11";
 
     nix-index-database = {
       url = "github:nix-community/nix-index-database";
@@ -16,12 +16,12 @@
 
     automatic-ripping-machine.url = "github:xieve/automatic-ripping-machine/dev?dir=nixos";
     hydrus = {
-      url = "github:hydrui/hydrus-nix";
-      inputs.nixpkgs.follows = "nixpkgs";
+      url = "github:hydrui/hydrus-nix/774125dcd3e13350918e05fe92b22047b9b2b095";
+      # inputs.nixpkgs.follows = "nixpkgs";
     };
     hydrui = {
       url = "github:hydrui/hydrui";
-      inputs.nixpkgs.follows = "nixpkgs";
+      inputs.nixpkgs.follows = "hydrus";
     };
 
     home-assistant-theme-material-you = {
