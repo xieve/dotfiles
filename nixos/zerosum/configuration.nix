@@ -108,7 +108,6 @@ in
       bespokesynth
       dolphin-emu
       flavours
-      jetbrains-toolbox
       krita
       libreoffice
       moonlight-qt
