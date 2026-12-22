@@ -28,6 +28,10 @@
     ~/.config/jj/config.toml: jj.toml
     ~/.config/mimeapps.list:
     ~/.config/opencode/opencode.jsonc:
+    ~/.pi/agent/AGENTS.md: pi/AGENTS.md
+    ~/.pi/agent/settings.json: pi/settings.json
+    ~/.pi/agent/models.json: pi/models.json
+    ~/.pi/agent/mcp-adapter.json: pi/mcp-adapter.json
 
 - shell:
   -

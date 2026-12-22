@@ -1,0 +1,33 @@
+{
+  "$schema": "https://pi.dev/schemas/settings.schema.json",
+  "packages": [
+    "npm:billion-context",
+    "npm:pi-mcp-adapter",
+    "npm:context-mode",
+    "npm:@juicesharp/rpiv-ask-user-question",
+    "npm:@narumitw/pi-plan-mode",
+    "npm:pi-web-access"
+  ],
+  "extensions": [
+    "-builtin:mcp"
+  ],
+  "defaultProvider": "uni",
+  "defaultModel": "deepseek-v4.1-flash",
+  "defaultThinkingLevel": "high",
+  "defaultTools": [
+    "+codemode",
+    "+grep",
+    "+find"
+  ],
+  "compaction": {
+    "enabled": false,
+    "reserveTokens": 1311
+  },
+  "lastChangelogVersion": "1.10.0",
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:pi-mcp-adapter\",\"scope\":\"user\"}": "7.0.1",
+    "{\"source\":\"npm:@narumitw/pi-plan-mode\",\"scope\":\"user\"}": "0.68.0",
+    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.49.0"
+  },
+  "hideThinkingBlock": true
+}

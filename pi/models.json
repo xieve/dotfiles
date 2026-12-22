@@ -1,0 +1,190 @@
+{
+  "$schema": "https://pi.dev/schemas/models.schema.json",
+  "providers": {
+    "uni": {
+      "name": "Uni",
+      "baseUrl": "https://ki-chat.uni-mainz.de/api",
+      "api": "openai-completions",
+      "apiKey": "unused",
+      "models": [
+        {
+          "id": "deepseek-v4.1-flash",
+          "name": "DeepSeek V4.1 Flash",
+          "input": [
+            "text",
+            "image"
+          ],
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "minimal": null,
+            "medium": null,
+            "low": "low",
+            "high": "high",
+            "max": "max"
+          },
+          "compat": {
+            "supportsReasoningEffort": true,
+            "thinkingFormat": "openai"
+          },
+          "contextWindow": 131072,
+          "maxTokens": 32768
+        },
+        {
+          "id": "qwen3.6-35b",
+          "name": "Qwen3.6 35B",
+          "contextWindow": 131072,
+          "maxTokens": 16384
+        }
+      ]
+    },
+    "llama-cpp": {
+      "name": "llama.cpp",
+      "baseUrl": "http://192.168.0.74:7070/v1",
+      "api": "openai-completions",
+      "apiKey": "unused",
+      "models": [
+        {
+          "id": "unsloth/gemma-4-12B-it-qat-GGUF:UD-Q4_K_XL",
+          "name": "Gemma 4 12B IT QAT",
+          "contextWindow": 64000,
+          "maxTokens": 64000
+        },
+        {
+          "id": "unsloth/gemma-4-26B-A4B-it-qat-GGUF",
+          "name": "Gemma 4 26B A4B IT QAT",
+          "contextWindow": 262144,
+          "maxTokens": 262144
+        }
+      ]
+    },
+    "vllm": {
+      "name": "vLLM",
+      "baseUrl": "http://172.23.26.131:8000/v1",
+      "api": "openai-completions",
+      "apiKey": "unused",
+      "models": [
+        {
+          "id": "google/gemma-4-12B-it-qat-w4a16-ct",
+          "name": "Gemma 4 12B IT QAT",
+          "contextWindow": 64000,
+          "maxTokens": 64000
+        },
+        {
+          "id": "unsloth/gemma-4-26B-A4B-it-qat-GGUF",
+          "name": "Gemma 4 26B A4B IT QAT",
+          "contextWindow": 262144,
+          "maxTokens": 262144
+        }
+      ]
+    },
+    "openrouter": {
+      "modelOverrides": {
+        "deepseek/deepseek-v4.1-flash-1017": {
+          "compat": {
+            "openRouterRouting": {
+              "max_price": {
+                "prompt": 0.1,
+                "completion": 0.5
+              }
+            }
+          }
+        },
+        "deepseek/deepseek-v4.1-flash-1214": {
+          "compat": {
+            "openRouterRouting": {
+              "max_price": {
+                "prompt": 0.1,
+                "completion": 0.5
+              }
+            }
+          }
+        }
+      },
+      "models": [
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1017:floor",
+          "name": "DeepSeek V4.1 Flash 1017 (Floor)",
+          "input": [
+            "text",
+            "image"
+          ],
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "minimal": null,
+            "medium": null,
+            "low": "low",
+            "high": "high",
+            "max": "max"
+          },
+          "contextWindow": 1048576,
+          "maxTokens": 384000,
+          "compat": {
+            "thinkingFormat": "openrouter",
+            "openRouterRouting": {
+              "max_price": {
+                "prompt": 0.1,
+                "completion": 0.5
+              },
+              "ignore": [
+                "baseten",
+                "crusoe/fp8/fast",
+                "fireworks/ultrafast",
+                "fireworks/us",
+                "inference-net",
+                "mistral/fp8",
+                "modal/fast",
+                "particle-ai/fp8/fast",
+                "primeintellect",
+                "relace/prime",
+                "together/fast",
+                "together/us",
+                "wafer"
+              ]
+            }
+          }
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214:floor",
+          "name": "DeepSeek V4.1 Flash 1214 (Floor)",
+          "input": [
+            "text",
+            "image"
+          ],
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "minimal": null,
+            "medium": null,
+            "low": "low",
+            "high": "high",
+            "max": "max"
+          },
+          "contextWindow": 1048576,
+          "maxTokens": 384000,
+          "compat": {
+            "thinkingFormat": "openrouter",
+            "openRouterRouting": {
+              "max_price": {
+                "prompt": 0.1,
+                "completion": 0.5
+              },
+              "ignore": [
+                "baseten/fast",
+                "chutes",
+                "fireworks/ultrafast",
+                "inferact-vllm",
+                "inference-net/fast",
+                "inference-net/us",
+                "ionstream",
+                "morph/fast",
+                "particle-ai/us/fast",
+                "primalabs",
+                "relace/prime",
+                "wafer"
+              ]
+            }
+          }
+        }
+      ]
+    }
+  }
+}
