@@ -1,5 +1,6 @@
 {
   self,
+  selfPkgs,
   config,
   lib,
   pkgs,
@@ -93,23 +94,28 @@ in
       "dialout"
     ];
     # User pkgs
-    packages = with pkgs; [
-      (pkgs.python3.withPackages (ps: with ps; [ black ] ++ pkgs.black.optional-dependencies.d))
-      atuin
-      dnsutils
-      fastfetch
-      fd
-      git-crypt
-      git-lfs
-      jujutsu
-      nmap
-      p7zip
-      ripgrep
-      sshfs
-      tree
-      xauth
-      xpra
-    ];
+    packages =
+      with pkgs;
+      [
+        (pkgs.python3.withPackages (ps: with ps; [ black ] ++ pkgs.black.optional-dependencies.d))
+        atuin
+        dnsutils
+        fastfetch
+        fd
+        git-crypt
+        git-lfs
+        jujutsu
+        nmap
+        p7zip
+        ripgrep
+        sshfs
+        tree
+        xauth
+        xpra
+      ]
+      ++ (with selfPkgs; [
+        pi-sandbox
+      ]);
   };
 
   # If NM is enabled, allow default user to manage it
@@ -119,6 +125,8 @@ in
     ""
     "${pkgs.networkmanager}/bin/nm-online -q"
   ];
+
+  virtualisation.podman.enable = true;
 
   # zsh & direnv
   environment.shells = with pkgs; [
