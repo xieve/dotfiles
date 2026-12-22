@@ -97,7 +97,6 @@
 	"notebook.markdown.lineHeight": 26,
 	"notebook.markup.fontFamily": "\"Inter\"",
 	"diffEditor.ignoreTrimWhitespace": true,
-	"haskell.manageHLS": "GHCup",
 	"terminal.integrated.fontLigatures.enabled": true,
 	"nix.enableLanguageServer": true,
 	"nix.serverPath": "nixd",
@@ -117,7 +116,7 @@
 	},
 	"webgl-glsl-editor.format.favorFloatingSuffix": false,
 	"[html]": {
-		"editor.defaultFormatter": "vscode.html-language-features"
+		"editor.defaultFormatter": "esbenp.prettier-vscode"
 	},
 	"python.analysis.typeCheckingMode": "standard",
 	"diffEditor.hideUnchangedRegions.enabled": true,
@@ -128,5 +127,21 @@
 	},
 	"editor.fontSize": 15,
 	"nix.serverSettings": {},
-	"diffEditor.maxComputationTime": 0
+	"diffEditor.maxComputationTime": 0,
+	"python.defaultInterpreterPath": "/home/xieve/dev/Solaar/.direnv/python-3.13",
+	"workbench.browser.openLocalhostLinks": false,
+	"json.schemaDownload.trustedDomains": {
+		"https://developer.microsoft.com/json-schemas/": true,
+		"https://json-schema.org/": true,
+		"https://json.schemastore.org/": true,
+		"https://models.dev": true,
+		"https://opencode.ai": true,
+		"https://raw.githubusercontent.com/devcontainers/spec/": true,
+		"https://raw.githubusercontent.com/microsoft/vscode/": true,
+		"https://schemastore.azurewebsites.net/": true,
+		"https://www.schemastore.org/": true
+	},
+	"python.analysis.diagnosticsSource": "Pyright",
+	"python.analysis.pyrightVersion": "1.1.397",
+	"python.analysis.includeAliasesFromUserFiles": true
 }
